@@ -1,0 +1,50 @@
+[
+    {
+        "nama": "Mawar",
+        "jenis": "Hias",
+        "interval_siram": 4,
+        "pakai_pupuk": false,
+        "terakhir_siram": "2026-12-01",
+        "terakhir_pupuk": "-"
+    },
+    {
+        "nama": "Cabai",
+        "jenis": "Sayur",
+        "interval_siram": 2,
+        "pakai_pupuk": true,
+        "terakhir_siram": "2026-11-29",
+        "terakhir_pupuk": "2026-11-29"
+    },
+    {
+        "nama": "Anggrek",
+        "jenis": "Hias",
+        "interval_siram": 4,
+        "pakai_pupuk": false,
+        "terakhir_siram": "2026-11-29",
+        "terakhir_pupuk": "-"
+    },
+    {
+        "nama": "Tomat",
+        "jenis": "Buah",
+        "interval_siram": 1,
+        "pakai_pupuk": true,
+        "terakhir_siram": "2026-11-29",
+        "terakhir_pupuk": "2026-11-29"
+    },
+    {
+        "nama": "Wortel",
+        "jenis": "Sayur",
+        "interval_siram": 3,
+        "pakai_pupuk": true,
+        "terakhir_siram": "2026-11-29",
+        "terakhir_pupuk": "2026-11-29"
+    },
+    {
+        "nama": "Bawang",
+        "jenis": "Sayur",
+        "interval_siram": 1,
+        "pakai_pupuk": true,
+        "terakhir_siram": "2026-11-29",
+        "terakhir_pupuk": "-"
+    }
+]
