@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 <div align="center">
 
 # 🌱 PlantCare
@@ -244,4 +243,3 @@ Program ini menerapkan **8 modul** praktikum Pemrograman Dasar:
 Dibuat dengan 🌱 untuk Tugas Akhir Praktikum Pemrograman Dasar 2026
 
 </div>
->>>>>>> 9add83e42f35f499ba75203d950cd0e38db16322
